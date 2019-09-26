@@ -17,7 +17,7 @@ target_server:
   __comment: "re-use credetioals from auth_server"
 
 rss_feeds:
-  - url: https://flaeming365.de/category/orte/potsdam-mittelmark/stadt-bad-belzig/feed/
+  - url: https://domain.de/rss/feed
     auth:
       key: "defined in environment configs"
       secret: "defined in environment configs"
