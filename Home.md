@@ -24,3 +24,5 @@ rss_feeds:
 ```
 
 Jeder RSS Feed nutzt dabei die Zugangsdaten eines bestimmten Datenlieferanten um eine nachträgliche Zuordnung sicherzustellen.
+
+Der `auth_server` ist hierbei der [Main-Server](https://github.com/ikuseiGmbH/smart-village-app-mainserver/wiki) und der `target_server` ist der [JSON to GraphQL Converter](https://github.com/ikuseiGmbH/smart-village-app-converter-json2graphql/wiki)
